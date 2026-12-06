@@ -90,7 +90,7 @@
 
 ## Certifications
 
-Eight Adobe credentials, including Adobe Certified Master for AEM Sites Architect, alongside Anthropic Claude, Microsoft Azure, and GitHub Copilot certifications. Every entry links to its issuer's verification record.
+Eleven Adobe credentials, ten of them for AEM, including Adobe Certified Master for AEM Sites Architect, alongside Anthropic Claude, Microsoft Azure, and GitHub Copilot certifications. Every entry links to its issuer's verification record.
 
 [View all certifications](/certifications/)
 
@@ -125,8 +125,8 @@ Eight Adobe credentials, including Adobe Certified Master for AEM Sites Architec
 | og:image:alt             | Jack Jin: Adobe Experience Manager Champion, AI agents and Edge Delivery Services                                                                                                                                                                                                                              |
 +--------------------------+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-[image0]: https://main--www-eds--jackzhaojin.aem.page/media_16a6241d1855a12492de16c9a741955d8b2d2c417.webp#width=756&height=426
+[image0]: https://main--www-eds--jackzhaojin.aem.page/media_16a6241d1855a12492de16c9a741955d8b2d2c417.webp#width=756\&height=426
 
-[image1]: https://main--www-eds--jackzhaojin.aem.page/media_14d1ac0ad972a1c6f26b89203d3287054e1dcc6d6.svg#width=1280&height=1000
+[image1]: https://main--www-eds--jackzhaojin.aem.page/media_14d1ac0ad972a1c6f26b89203d3287054e1dcc6d6.svg#width=1280\&height=1000
 
-[image2]: https://main--www-eds--jackzhaojin.aem.page/media_18d1255b1fbf5a8949c36c5d58a2d2043923be629.png#width=1200&height=630
+[image2]: https://main--www-eds--jackzhaojin.aem.page/media_18d1255b1fbf5a8949c36c5d58a2d2043923be629.png#width=1200\&height=630
