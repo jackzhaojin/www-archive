@@ -517,6 +517,14 @@
 | id                                                                    | aem-rockstar-2024                                       |
 +-----------------------------------------------------------------------+---------------------------------------------------------+
 
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Frame (sub, portrait)                                                                                                                                                 |
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| ![Jack on stage at the AEM Rockstar finals at Adobe Summit 2024, in a dark blazer, gesturing to the audience as he presents behind a table with two laptops.][image8] |
+|                                                                                                                                                                       |
+| On stage in Las Vegas for the AEM Rockstar finals.                                                                                                                    |
++-----------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
 +-------------------------------------------------------------------------------------------------------------------------------------+
 | Proof Links                                                                                                                         |
 +-------------------------------------------------------------------------------------------------------------------------------------+
@@ -571,18 +579,20 @@
 | project-anchors | ch-rockstar p-rockstar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 +-----------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-[image0]: https://main--www-eds--jackzhaojin.aem.page/media_1509de79ccbe0ae087276acbbf198918b98598220.jpg#width=1070&height=490
+[image0]: https://main--www-eds--jackzhaojin.aem.page/media_1509de79ccbe0ae087276acbbf198918b98598220.jpg#width=1070\&height=490
 
-[image1]: https://main--www-eds--jackzhaojin.aem.page/media_121afd009b64d956f983c7af02a20b6ff965434bc.jpg#width=1108&height=538
+[image1]: https://main--www-eds--jackzhaojin.aem.page/media_121afd009b64d956f983c7af02a20b6ff965434bc.jpg#width=1108\&height=538
 
-[image2]: https://main--www-eds--jackzhaojin.aem.page/media_1daebae29162cf75b2538c707f9e832d905ed389a.svg#width=1280&height=660
+[image2]: https://main--www-eds--jackzhaojin.aem.page/media_1daebae29162cf75b2538c707f9e832d905ed389a.svg#width=1280\&height=660
 
-[image3]: https://main--www-eds--jackzhaojin.aem.page/media_180f56cb8a165ec75c02a29d31d6ebaf0485e7b05.jpg#width=1108&height=494
+[image3]: https://main--www-eds--jackzhaojin.aem.page/media_180f56cb8a165ec75c02a29d31d6ebaf0485e7b05.jpg#width=1108\&height=494
 
-[image4]: https://main--www-eds--jackzhaojin.aem.page/media_1fd3a7271bb6d481efbb0deb7e629bf5986699d29.jpg#width=1000&height=210
+[image4]: https://main--www-eds--jackzhaojin.aem.page/media_1fd3a7271bb6d481efbb0deb7e629bf5986699d29.jpg#width=1000\&height=210
 
-[image5]: https://main--www-eds--jackzhaojin.aem.page/media_158f79d380d9002b4d4b4a4c68d3198a8b6d3785a.jpg#width=1060&height=250
+[image5]: https://main--www-eds--jackzhaojin.aem.page/media_158f79d380d9002b4d4b4a4c68d3198a8b6d3785a.jpg#width=1060\&height=250
 
-[image6]: https://main--www-eds--jackzhaojin.aem.page/media_1f472c75c337b2fddb24f6c3138bdb1545ecb5315.jpg#width=905&height=498
+[image6]: https://main--www-eds--jackzhaojin.aem.page/media_1f472c75c337b2fddb24f6c3138bdb1545ecb5315.jpg#width=905\&height=498
 
-[image7]: https://main--www-eds--jackzhaojin.aem.page/media_135dfe8ec086e090db01c84b19b525cb04fd03eb9.jpg#width=714&height=322
+[image7]: https://main--www-eds--jackzhaojin.aem.page/media_135dfe8ec086e090db01c84b19b525cb04fd03eb9.jpg#width=714\&height=322
+
+[image8]: https://main--www-eds--jackzhaojin.aem.page/media_1a91aa8b7f4177c1cdd94b2fddc0c989b4685975c.jpg#width=1170\&height=1560
