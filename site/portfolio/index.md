@@ -126,6 +126,9 @@ For the record
 | Dec 2026                                                 | Selected to speak at The Skill Exchange at Adobe Summit |
 |                                                          | 2027                                                    |
 +----------------------------------------------------------+---------------------------------------------------------+
+| Dec 2026                                                 | Microsoft Certified: AI Transformation Leader (AB-731)  |
+|                                                          | and AI Business Professional (AB-730)                   |
++----------------------------------------------------------+---------------------------------------------------------+
 | Dec 2026                                                 | Claude Certified Developer - Professional: all five     |
 |                                                          | Claude certifications                                   |
 +----------------------------------------------------------+---------------------------------------------------------+
@@ -158,7 +161,7 @@ For the record
 +----------------------------------------------------------+---------------------------------------------------------+
 | 2024                                                     | AEM Rockstar winner, Adobe Summit                       |
 +----------------------------------------------------------+---------------------------------------------------------+
-| Adobe: AEM Sites Architect (Master) \+ 9 more AEM · Microsoft: AZ-305 \+ 6 more active (AI-102 expired Aug 2026) · |
+| Adobe: AEM Sites Architect (Master) \+ 9 more AEM · Microsoft: AZ-305 \+ 8 more active (AI-102 expired Aug 2026) · |
 | Anthropic: all five Claude certifications · Accenture: Certified Full Stack FDE                                    |
 +--------------------------------------------------------------------------------------------------------------------+
 
