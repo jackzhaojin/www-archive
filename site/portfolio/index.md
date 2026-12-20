@@ -162,8 +162,8 @@ For the record
 +----------------------------------------------------------+-----------------------------------------------------------+
 | 2024                                                     | AEM Rockstar winner, Adobe Summit                         |
 +----------------------------------------------------------+-----------------------------------------------------------+
-| Adobe: AEM Sites Architect (Master) \+ 9 more AEM · Microsoft: AZ-305 \+ 9 more active (AI-102 expired Aug 2026) ·   |
-| Anthropic: all five Claude certifications · Accenture: Certified Full Stack FDE                                      |
+| Adobe: AEM Sites Architect (Master) \+ 9 more AEM · Microsoft: AZ-305 \+ 9 more active (AI-102 retired by Microsoft  |
+| Jun 2026, expired Aug 2026) · Anthropic: all five Claude certifications · Accenture: Certified Full Stack FDE        |
 +----------------------------------------------------------------------------------------------------------------------+
 
 +------------------------+
