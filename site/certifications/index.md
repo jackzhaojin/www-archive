@@ -12,91 +12,97 @@
 | Retired means the issuer no longer offers that certification; it does not revoke or invalidate one already earned.  |
 +---------------------------------------------------------------------------------------------------------------------+
 
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| Figure (board, open)                                                                                                                                                                                                                                                                                                                              |
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| ![A map of Jack Jin's 28 certifications, 17 earned in 2026, branching out from his photo. Adobe Experience Manager: 10. Microsoft Azure: 5. AI: 13, split into Anthropic Claude (5), Microsoft and GitHub (7) and Accenture (1). Arrows show AB-620 leading to AB-100 and AZ-104 leading to AZ-305. Every certification is listed below.][image0] |
-+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
++-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Figure (adaptive, open)                                                                                                                                                                                                                                                                                                                                           |
++---------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Desktop light | ![A map of Jack Jin's 28 certifications, 17 earned in 2026, branching out from his photo. Adobe Experience Manager: 10. Microsoft Azure: 5. AI: 13, split into Anthropic Claude (5), Microsoft and GitHub (7) and Accenture (1). Arrows show AB-620 leading to AB-100 and AZ-104 leading to AZ-305. Every certification is listed below.][image0] |
++---------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Desktop dark  | ![A map of Jack Jin's 28 certifications, 17 earned in 2026, branching out from his photo. Adobe Experience Manager: 10. Microsoft Azure: 5. AI: 13, split into Anthropic Claude (5), Microsoft and GitHub (7) and Accenture (1). Arrows show AB-620 leading to AB-100 and AZ-104 leading to AZ-305. Every certification is listed below.][image1] |
++---------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Phone light   | ![A map of Jack Jin's 28 certifications, 17 earned in 2026, branching out from his photo. Adobe Experience Manager: 10. Microsoft Azure: 5. AI: 13, split into Anthropic Claude (5), Microsoft and GitHub (7) and Accenture (1). Every certification is listed below.][image2]                                                                    |
++---------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| Phone dark    | ![A map of Jack Jin's 28 certifications, 17 earned in 2026, branching out from his photo. Adobe Experience Manager: 10. Microsoft Azure: 5. AI: 13, split into Anthropic Claude (5), Microsoft and GitHub (7) and Accenture (1). Every certification is listed below.][image3]                                                                    |
++---------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
 ---
 
 ## Accenture and AI Certifications
 
-+---------------------------------------------------------------------------------------------------------------------------------------+
-| Credentials                                                                                                                           |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Anthropic   | ### [Claude Certified Developer - Professional](https://www.credly.com/badges/e70013f0-8abf-4200-92d0-233025a3d23b)     |
-|             |                                                                                                                         |
-| ![][image1] | Issued by Anthropic                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Dec 3, 2026                                                                                                     |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/e70013f0-8abf-4200-92d0-233025a3d23b)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Accenture   | ### [Certified Full Stack FDE](https://www.credly.com/badges/53bba88d-35f2-40d6-8d85-20f74fb6e790)                      |
-|             |                                                                                                                         |
-| ![][image2] | Issued by Accenture                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Nov 9, 2026                                                                                                     |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/53bba88d-35f2-40d6-8d85-20f74fb6e790)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Anthropic   | ### [Claude Certified Architect - Professional](https://www.credly.com/badges/b6f37455-423d-49f9-9dfe-7c3e4e558000)     |
-|             |                                                                                                                         |
-| ![][image3] | Issued by Anthropic                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Aug 26, 2026                                                                                                    |
-|             |                                                                                                                         |
-|             | Expires: Aug 26, 2027                                                                                                   |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/b6f37455-423d-49f9-9dfe-7c3e4e558000)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Anthropic   | ### [Claude Certified Developer - Foundations](https://www.credly.com/badges/c278bfde-aa69-4b5d-ab10-d70b69dd57a1)      |
-|             |                                                                                                                         |
-| ![][image4] | Issued by Anthropic                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Aug 23, 2026                                                                                                    |
-|             |                                                                                                                         |
-|             | Expires: Aug 23, 2027                                                                                                   |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/c278bfde-aa69-4b5d-ab10-d70b69dd57a1)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Anthropic   | ### [Claude Certified Associate - Foundations](https://www.credly.com/badges/6a79f1e4-d41e-4f3a-8931-db98964d8faf)      |
-|             |                                                                                                                         |
-| ![][image5] | Issued by Anthropic                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Aug 13, 2026                                                                                                    |
-|             |                                                                                                                         |
-|             | Expires: Aug 13, 2027                                                                                                   |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/6a79f1e4-d41e-4f3a-8931-db98964d8faf)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Anthropic   | ### [Claude Certified Architect - Foundations](https://www.credly.com/badges/854221f9-d37f-46ea-af1c-3c5f8adf26f6)      |
-|             |                                                                                                                         |
-| ![][image6] | Issued by Anthropic                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: Mar 23, 2026                                                                                                    |
-|             |                                                                                                                         |
-|             | Expires: Mar 23, 2027                                                                                                   |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/854221f9-d37f-46ea-af1c-3c5f8adf26f6)                                 |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Accenture   | ### [Senior Technology Architect](https://www.credly.com/badges/11e07aec-04a0-4e93-bdce-fdbd29744fcb/linked_in_profile) |
-|             |                                                                                                                         |
-| ![][image7] | Issued by Accenture                                                                                                     |
-|             |                                                                                                                         |
-|             | Earned: June 23, 2025                                                                                                   |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/11e07aec-04a0-4e93-bdce-fdbd29744fcb/linked_in_profile)               |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
-| Make        | ### [AI Automation Explorer](https://www.credly.com/badges/81961bf9-8aa2-44cd-a58d-25d727a5f471/linked_in_profile)      |
-|             |                                                                                                                         |
-| ![][image8] | Issued by Make                                                                                                          |
-|             |                                                                                                                         |
-|             | Earned: Nov 24, 2025                                                                                                    |
-|             |                                                                                                                         |
-|             | [Verify credential](https://www.credly.com/badges/81961bf9-8aa2-44cd-a58d-25d727a5f471/linked_in_profile)               |
-+-------------+-------------------------------------------------------------------------------------------------------------------------+
++----------------------------------------------------------------------------------------------------------------------------------------+
+| Credentials                                                                                                                            |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Anthropic    | ### [Claude Certified Developer - Professional](https://www.credly.com/badges/e70013f0-8abf-4200-92d0-233025a3d23b)     |
+|              |                                                                                                                         |
+| ![][image4]  | Issued by Anthropic                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Dec 3, 2026                                                                                                     |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/e70013f0-8abf-4200-92d0-233025a3d23b)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Accenture    | ### [Certified Full Stack FDE](https://www.credly.com/badges/53bba88d-35f2-40d6-8d85-20f74fb6e790)                      |
+|              |                                                                                                                         |
+| ![][image5]  | Issued by Accenture                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Nov 9, 2026                                                                                                     |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/53bba88d-35f2-40d6-8d85-20f74fb6e790)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Anthropic    | ### [Claude Certified Architect - Professional](https://www.credly.com/badges/b6f37455-423d-49f9-9dfe-7c3e4e558000)     |
+|              |                                                                                                                         |
+| ![][image6]  | Issued by Anthropic                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Aug 26, 2026                                                                                                    |
+|              |                                                                                                                         |
+|              | Expires: Aug 26, 2027                                                                                                   |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/b6f37455-423d-49f9-9dfe-7c3e4e558000)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Anthropic    | ### [Claude Certified Developer - Foundations](https://www.credly.com/badges/c278bfde-aa69-4b5d-ab10-d70b69dd57a1)      |
+|              |                                                                                                                         |
+| ![][image7]  | Issued by Anthropic                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Aug 23, 2026                                                                                                    |
+|              |                                                                                                                         |
+|              | Expires: Aug 23, 2027                                                                                                   |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/c278bfde-aa69-4b5d-ab10-d70b69dd57a1)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Anthropic    | ### [Claude Certified Associate - Foundations](https://www.credly.com/badges/6a79f1e4-d41e-4f3a-8931-db98964d8faf)      |
+|              |                                                                                                                         |
+| ![][image8]  | Issued by Anthropic                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Aug 13, 2026                                                                                                    |
+|              |                                                                                                                         |
+|              | Expires: Aug 13, 2027                                                                                                   |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/6a79f1e4-d41e-4f3a-8931-db98964d8faf)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Anthropic    | ### [Claude Certified Architect - Foundations](https://www.credly.com/badges/854221f9-d37f-46ea-af1c-3c5f8adf26f6)      |
+|              |                                                                                                                         |
+| ![][image9]  | Issued by Anthropic                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: Mar 23, 2026                                                                                                    |
+|              |                                                                                                                         |
+|              | Expires: Mar 23, 2027                                                                                                   |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/854221f9-d37f-46ea-af1c-3c5f8adf26f6)                                 |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Accenture    | ### [Senior Technology Architect](https://www.credly.com/badges/11e07aec-04a0-4e93-bdce-fdbd29744fcb/linked_in_profile) |
+|              |                                                                                                                         |
+| ![][image10] | Issued by Accenture                                                                                                     |
+|              |                                                                                                                         |
+|              | Earned: June 23, 2025                                                                                                   |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/11e07aec-04a0-4e93-bdce-fdbd29744fcb/linked_in_profile)               |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
+| Make         | ### [AI Automation Explorer](https://www.credly.com/badges/81961bf9-8aa2-44cd-a58d-25d727a5f471/linked_in_profile)      |
+|              |                                                                                                                         |
+| ![][image11] | Issued by Make                                                                                                          |
+|              |                                                                                                                         |
+|              | Earned: Nov 24, 2025                                                                                                    |
+|              |                                                                                                                         |
+|              | [Verify credential](https://www.credly.com/badges/81961bf9-8aa2-44cd-a58d-25d727a5f471/linked_in_profile)               |
++--------------+-------------------------------------------------------------------------------------------------------------------------+
 
 ---
 
@@ -107,7 +113,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Sites Architect](https://certification.adobe.com/credential/verify/2267ef12-f924-4fd6-81e1-850ff2d35ad8)              |
 |              |                                                                                                                                                     |
-| ![][image9]  | Adobe Certified Master                                                                                                                              |
+| ![][image12] | Adobe Certified Master                                                                                                                              |
 |              |                                                                                                                                                     |
 |              | Earned: May 15, 2023                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -117,7 +123,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Sites Developer](https://certification.adobe.com/credential/verify/07631ead-2636-44cc-a4f4-2802a6de2999)              |
 |              |                                                                                                                                                     |
-| ![][image10] | Adobe Certified Expert                                                                                                                              |
+| ![][image13] | Adobe Certified Expert                                                                                                                              |
 |              |                                                                                                                                                     |
 |              | Earned: May 15, 2023                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -127,7 +133,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager as a Cloud Service Migration](https://certification.adobe.com/credential/verify/a3855ed3-ba7f-4fec-8157-20ceebcab2ee) |
 |              |                                                                                                                                                     |
-| ![][image10] | Adobe Certified Expert                                                                                                                              |
+| ![][image13] | Adobe Certified Expert                                                                                                                              |
 |              |                                                                                                                                                     |
 |              | Earned: Sep 08, 2023                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -137,7 +143,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Dev/Ops Engineer](https://certification.adobe.com/credential/verify/ef61dcaf-a09b-11f1-bdd6-42010a400002)             |
 |              |                                                                                                                                                     |
-| ![][image10] | Adobe Certified Expert                                                                                                                              |
+| ![][image13] | Adobe Certified Expert                                                                                                                              |
 |              |                                                                                                                                                     |
 |              | Earned: Mar 30, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -147,7 +153,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Sites Business Practitioner](https://certification.adobe.com/credential/verify/ef66508e-a09b-11f1-bdd6-42010a400002)  |
 |              |                                                                                                                                                     |
-| ![][image10] | Adobe Certified Expert                                                                                                                              |
+| ![][image13] | Adobe Certified Expert                                                                                                                              |
 |              |                                                                                                                                                     |
 |              | Earned: Jun 13, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -157,7 +163,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Assets Developer](https://certification.adobe.com/credential/verify/fb5cec36-fd38-11f0-81b9-42010a400fdc)             |
 |              |                                                                                                                                                     |
-| ![][image11] | Adobe Certified Professional                                                                                                                        |
+| ![][image14] | Adobe Certified Professional                                                                                                                        |
 |              |                                                                                                                                                     |
 |              | Earned: Jan 24, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -167,7 +173,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Business Practitioner](https://certification.adobe.com/credential/verify/ef900d6d-a09b-11f1-bdd6-42010a400002)        |
 |              |                                                                                                                                                     |
-| ![][image11] | Adobe Certified Professional                                                                                                                        |
+| ![][image14] | Adobe Certified Professional                                                                                                                        |
 |              |                                                                                                                                                     |
 |              | Earned: Apr 10, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -177,7 +183,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Digital Librarian](https://certification.adobe.com/credential/verify/9944c287-cc07-11f1-bdd6-42010a400002)            |
 |              |                                                                                                                                                     |
-| ![][image11] | Adobe Certified Professional                                                                                                                        |
+| ![][image14] | Adobe Certified Professional                                                                                                                        |
 |              |                                                                                                                                                     |
 |              | Earned: Oct 19, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -187,7 +193,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Sites Content Author](https://certification.adobe.com/credential/verify/aa587096-cc04-11f1-bdd6-42010a400002)         |
 |              |                                                                                                                                                     |
-| ![][image11] | Adobe Certified Professional                                                                                                                        |
+| ![][image14] | Adobe Certified Professional                                                                                                                        |
 |              |                                                                                                                                                     |
 |              | Earned: Oct 19, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -197,7 +203,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Experience Manager Sites Technical Foundations](https://certification.adobe.com/credential/verify/a2ee3b1e-cbff-11f1-bdd6-42010a400002)  |
 |              |                                                                                                                                                     |
-| ![][image11] | Adobe Certified Professional                                                                                                                        |
+| ![][image14] | Adobe Certified Professional                                                                                                                        |
 |              |                                                                                                                                                     |
 |              | Earned: Oct 19, 2026                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -207,7 +213,7 @@
 +--------------+-----------------------------------------------------------------------------------------------------------------------------------------------------+
 | Adobe        | ### [Adobe Digital Experience Developer](https://certification.adobe.com/credential/verify/dcf29117-d81e-47fb-a6cf-52ea3a5d060a)                    |
 |              |                                                                                                                                                     |
-| ![][image12] | Issued by Adobe                                                                                                                                     |
+| ![][image15] | Issued by Adobe                                                                                                                                     |
 |              |                                                                                                                                                     |
 |              | Earned: Aug 27, 2018                                                                                                                                |
 |              |                                                                                                                                                     |
@@ -223,7 +229,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AB-100: Microsoft Agentic AI Business Solutions Architect Expert](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/C570C0CB5B5A3446?sharingId=9B9C780AB67D07B0) |
 |              |                                                                                                                                                                                          |
-| ![][image13] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image16] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Dec 21, 2026                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -233,7 +239,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AB-620: Microsoft AI Agent Builder Associate](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/3300F75C8CCF3081?sharingId=9B9C780AB67D07B0)                     |
 |              |                                                                                                                                                                                          |
-| ![][image14] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image17] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Dec 17, 2026                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -243,7 +249,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AB-731: Microsoft AI Transformation Leader](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/4676F0DF239DBF12?sharingId=9B9C780AB67D07B0)                       |
 |              |                                                                                                                                                                                          |
-| ![][image15] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image18] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Dec 16, 2026                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -251,7 +257,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AB-730: Microsoft AI Business Professional](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/8E1CBCA78CA626C7?sharingId=9B9C780AB67D07B0)                       |
 |              |                                                                                                                                                                                          |
-| ![][image16] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image19] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Dec 16, 2026                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -259,7 +265,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AZ-305: Microsoft Azure Solutions Architect Expert](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/593378EEF6DF7EE3?sharingId=9B9C780AB67D07B0)               |
 |              |                                                                                                                                                                                          |
-| ![][image13] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image16] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: May 19, 2025                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -271,7 +277,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [GH-300: GitHub CoPilot](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/EB0C1218AC440BE1?sharingId=9B9C780AB67D07B0)                                           |
 |              |                                                                                                                                                                                          |
-| ![][image17] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image20] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Nov 29, 2025                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -281,7 +287,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AZ-204: Microsoft Azure Developer](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/D1DBEB9137B07C7B?sharingId=9B9C780AB67D07B0)                                |
 |              |                                                                                                                                                                                          |
-| ![][image14] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image17] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Apr 14, 2025                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -295,7 +301,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AZ-104: Microsoft Azure Administrator](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/23F22C21B2692A?sharingId=9B9C780AB67D07B0)                              |
 |              |                                                                                                                                                                                          |
-| ![][image14] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image17] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Feb 16, 2025                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -307,7 +313,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AI-102: Microsoft Azure AI Engineer](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/C401D7EBEA322EB8?sharingId=9B9C780AB67D07B0)                              |
 |              |                                                                                                                                                                                          |
-| ![][image14] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image17] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Aug 18, 2024                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -321,7 +327,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AZ-900: Microsoft Azure Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/DD7D57615CCFE854?sharingId=9B9C780AB67D07B0)                             |
 |              |                                                                                                                                                                                          |
-| ![][image18] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image21] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Jun 7, 2023                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
@@ -329,7 +335,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [AI-900: Microsoft Azure AI Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/BA672553563383CA?sharingId=9B9C780AB67D07B0)                          |
 |              |                                                                                                                                                                                          |
-| ![][image18] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image21] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Aug 16, 2023                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -339,7 +345,7 @@
 +--------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | Microsoft    | ### [PL-900: Microsoft Power Platform Fundamentals](https://learn.microsoft.com/api/credentials/share/en-us/JackJin-6120/21E4E039B8D5B9D5?sharingId=9B9C780AB67D07B0)                    |
 |              |                                                                                                                                                                                          |
-| ![][image18] | Issued by Microsoft                                                                                                                                                                      |
+| ![][image21] | Issued by Microsoft                                                                                                                                                                      |
 |              |                                                                                                                                                                                          |
 |              | Earned: Aug 25, 2024                                                                                                                                                                     |
 |              |                                                                                                                                                                                          |
@@ -380,40 +386,46 @@ Conference sessions and community talks have their own home.
 | og:image:alt | Jack Jin: Adobe Experience Manager Champion, AI agents and Edge Delivery Services                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 +--------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 
-[image0]: https://main--www-eds--jackzhaojin.aem.page/media_16056f2f4f00f9ed81f77a64ba2f19ef4fe621494.gif#width=2000\&height=636
+[image0]: https://main--www-eds--jackzhaojin.aem.page/media_128741852aba254873c7184389eaa52a3082b42f0.gif#width=2000\&height=623
 
-[image1]: https://main--www-eds--jackzhaojin.aem.page/media_1c7230cdc00ea7ee94e5766dd660f388448a1e460.png#width=600\&height=600
+[image1]: https://main--www-eds--jackzhaojin.aem.page/media_148ed7be167d1c9c087b0ae93010e209e392bc29d.gif#width=2000\&height=623
 
-[image2]: https://main--www-eds--jackzhaojin.aem.page/media_1af14e22e7bd1efa4617af732b471d8f84e6ae859.png#width=600\&height=600
+[image2]: https://main--www-eds--jackzhaojin.aem.page/media_1ccaabbe063c813eabcb56c76af460e68b74afaf2.gif#width=750\&height=1928
 
-[image3]: https://main--www-eds--jackzhaojin.aem.page/media_1ca332b35780158506389b327ffeb4d9947e39d00.png#width=340\&height=340
+[image3]: https://main--www-eds--jackzhaojin.aem.page/media_16a4b08bc582627624acd2b463023d7616e6cabba.gif#width=750\&height=1928
 
-[image4]: https://main--www-eds--jackzhaojin.aem.page/media_19c38b879d0bc216ec2f4f8ea2d484db9b2943002.png#width=340\&height=340
+[image4]: https://main--www-eds--jackzhaojin.aem.page/media_1c7230cdc00ea7ee94e5766dd660f388448a1e460.png#width=600\&height=600
 
-[image5]: https://main--www-eds--jackzhaojin.aem.page/media_12a5eef70a5dcec10c83053327f5fd8006d717488.png#width=340\&height=340
+[image5]: https://main--www-eds--jackzhaojin.aem.page/media_1af14e22e7bd1efa4617af732b471d8f84e6ae859.png#width=600\&height=600
 
-[image6]: https://main--www-eds--jackzhaojin.aem.page/media_1d17a5d85b0833ba8590dabb824895dc7a4020415.png#width=604\&height=604
+[image6]: https://main--www-eds--jackzhaojin.aem.page/media_1ca332b35780158506389b327ffeb4d9947e39d00.png#width=340\&height=340
 
-[image7]: https://main--www-eds--jackzhaojin.aem.page/media_1c750d6cef44cba3fde6be72239fba4ae28cc4d1d.png#width=600\&height=600
+[image7]: https://main--www-eds--jackzhaojin.aem.page/media_19c38b879d0bc216ec2f4f8ea2d484db9b2943002.png#width=340\&height=340
 
-[image8]: https://main--www-eds--jackzhaojin.aem.page/media_1538e299627fe613473866c17e184e3f7d896832c.png#width=512\&height=512
+[image8]: https://main--www-eds--jackzhaojin.aem.page/media_12a5eef70a5dcec10c83053327f5fd8006d717488.png#width=340\&height=340
 
-[image9]: https://main--www-eds--jackzhaojin.aem.page/media_11bd9803e3fc6376e5523bc1fd000e6b2c1aebc5b.png#width=340\&height=340
+[image9]: https://main--www-eds--jackzhaojin.aem.page/media_1d17a5d85b0833ba8590dabb824895dc7a4020415.png#width=604\&height=604
 
-[image10]: https://main--www-eds--jackzhaojin.aem.page/media_15067d93097812779053d649ac16bd29e12d1246f.png#width=340\&height=340
+[image10]: https://main--www-eds--jackzhaojin.aem.page/media_1c750d6cef44cba3fde6be72239fba4ae28cc4d1d.png#width=600\&height=600
 
-[image11]: https://main--www-eds--jackzhaojin.aem.page/media_1408698bb5809d8bc3f073f7978b94caeba6fe4b9.png#width=480\&height=480
+[image11]: https://main--www-eds--jackzhaojin.aem.page/media_1538e299627fe613473866c17e184e3f7d896832c.png#width=512\&height=512
 
-[image12]: https://main--www-eds--jackzhaojin.aem.page/media_18675acab3d105649c6adf7a7f6c0b30e0e52f122.png#width=600\&height=600
+[image12]: https://main--www-eds--jackzhaojin.aem.page/media_11bd9803e3fc6376e5523bc1fd000e6b2c1aebc5b.png#width=340\&height=340
 
-[image13]: https://main--www-eds--jackzhaojin.aem.page/media_16fcfd0a3c43ec9cd39f3074f2e7ac0284676ae87.svg#width=300\&height=300
+[image13]: https://main--www-eds--jackzhaojin.aem.page/media_15067d93097812779053d649ac16bd29e12d1246f.png#width=340\&height=340
 
-[image14]: https://main--www-eds--jackzhaojin.aem.page/media_1cf4a1225fad34300f533826fe4a71fd83170ea84.svg#width=300\&height=300
+[image14]: https://main--www-eds--jackzhaojin.aem.page/media_1408698bb5809d8bc3f073f7978b94caeba6fe4b9.png#width=480\&height=480
 
-[image15]: https://main--www-eds--jackzhaojin.aem.page/media_16f98a82dc3a0f561bbaf05ad26ef60d75ec841c2.svg#width=150\&height=150
+[image15]: https://main--www-eds--jackzhaojin.aem.page/media_18675acab3d105649c6adf7a7f6c0b30e0e52f122.png#width=600\&height=600
 
-[image16]: https://main--www-eds--jackzhaojin.aem.page/media_1d4cca5ed374e87fc2a6971c484c3316fc40f33b8.svg#width=150\&height=150
+[image16]: https://main--www-eds--jackzhaojin.aem.page/media_16fcfd0a3c43ec9cd39f3074f2e7ac0284676ae87.svg#width=300\&height=300
 
-[image17]: https://main--www-eds--jackzhaojin.aem.page/media_170e6d8bd560b68244f0d0aba7ab039bcc83a70bd.png#width=340\&height=340
+[image17]: https://main--www-eds--jackzhaojin.aem.page/media_1cf4a1225fad34300f533826fe4a71fd83170ea84.svg#width=300\&height=300
 
-[image18]: https://main--www-eds--jackzhaojin.aem.page/media_1457ddde61268c12ed8bd8226468f70be3cc54bdc.svg#width=300\&height=300
+[image18]: https://main--www-eds--jackzhaojin.aem.page/media_16f98a82dc3a0f561bbaf05ad26ef60d75ec841c2.svg#width=150\&height=150
+
+[image19]: https://main--www-eds--jackzhaojin.aem.page/media_1d4cca5ed374e87fc2a6971c484c3316fc40f33b8.svg#width=150\&height=150
+
+[image20]: https://main--www-eds--jackzhaojin.aem.page/media_170e6d8bd560b68244f0d0aba7ab039bcc83a70bd.png#width=340\&height=340
+
+[image21]: https://main--www-eds--jackzhaojin.aem.page/media_1457ddde61268c12ed8bd8226468f70be3cc54bdc.svg#width=300\&height=300
